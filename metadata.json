@@ -1,0 +1,6 @@
+{
+  "name": "TrailCache",
+  "description": "Downloadable offline field map and live GPS tracker that continues working without an internet connection.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
